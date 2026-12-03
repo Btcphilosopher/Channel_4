@@ -1,0 +1,6 @@
+{
+  "name": "Channel 4 — Independent Streaming Concept",
+  "description": "Independent Channel 4-inspired streaming platform prototype featuring adaptive HLS playback, live demo broadcast, My4 watchlists, profiles, and studio content administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
